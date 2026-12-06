@@ -1,0 +1,1 @@
+if(!document.getElementById("w35"))throw location.reload(),0;(()=>{var e=window.MI;e.provide("preset:say",(()=>({close(){e.hush()},open(r){if(e.busy()||r.restored)return;const t="string"==typeof r.data.message?r.data.message:"";e.remember(),e.clearEntry(),e.greet()||t&&e.say(t)}})))})();
