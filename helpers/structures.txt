@@ -1,0 +1,49 @@
+Helpers Structures:
+
+Scene specific sequences:
+
+s12:
+- wait for s12 scene (log: [s12auto] started)
+- observe canvas for obstacles
+- emulate jumps 
+- check score every 2500 (log: [s12auto] #% completed) out of 10000
+- retry if a fail accured (log: [s12auto] failed a jump)
+- check for cake (r12) (log: [s12auto] completed)
+
+s18:
+- wait for s18 scene (log: [s18enter] started)
+- solve calibration (log: [s18enter] calibration solved)
+
+(log: [s18enter] got <items>)
+- press tree - check if i got a stick (h7)
+- press water with stick - no more stick (h7)
+- press pebble - check if i have a rock (n4)
+- press water with rock - check for axe (w8)
+- press tree with axe - check for log (b2)
+- press water with axe - check for rock (n4) and brush (g3)
+- press water with log - check for door (s5)
+
+- place door on scene - no more door (s5) (log: [s18enter] placed the door)
+- press door with brush - wait for draw panel 
+- draw <--> on draw panel (log: [s18enter] Arrow drawn)
+- click the door again
+- check for scene after finished:
+-- s03 (log: [s18enter] completed)
+-- s23 (log: [s18enter] failed to finish)
+
+s03:
+- wait for s03 scene (log: [s03exit] started)
+- observe scene for doors
+
+(log: [s03exit] door #/3 clicked)
+- click door 03-k86cph (or floor until there is such door in a room)
+- click door 03-ha533r (or floor until there is such door in a room)
+- click door 03-qudknx (or floor until there is such door in a room)
+
+- check if the finish room is 03-f4d99a (log: [s03exit] exit door found)
+- press the only door with a brush (g3)
+- draw "МИ" on draw panel (log: [s03exit] "МИ" drawn)
+- click once again on the only door
+- check if the room is now 03-ak7ahy (log: [s03exit] hotel exited)
+- click the only door there
+- check for scene (not s03) and rock (n4) (log: [s03exit] completed)
