@@ -1,0 +1,14 @@
+{
+    "ok": true,
+    "scene": "rsc",
+    "code": "g7dra3sx",
+    "packs": [
+        "vy8tjxff"
+    ],
+    "items": [],
+    "screen": {
+        "kind": "lock",
+        "left": 600,
+        "text": "Доступ заблокирован за нарушение закона о цифровой безопасности"
+    }
+}

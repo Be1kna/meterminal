@@ -1,0 +1,35 @@
+{
+    "ok": true,
+    "steps": [
+        {
+            "n": "zcpi2ayn",
+            "run": "each",
+            "with": {
+                "d": "/api/asset/03-8insr9"
+            }
+        }
+    ],
+    "scene": "s03",
+    "items": [
+        {
+            "k": "c16",
+            "src": "/api/asset/16-hmaagz"
+        },
+        {
+            "k": "r12",
+            "src": "/api/asset/12-vd2pha"
+        },
+        {
+            "k": "v2",
+            "src": "/api/asset/15-3684pa"
+        },
+        {
+            "k": "n4",
+            "src": "/api/asset/18-9uaavu"
+        },
+        {
+            "k": "g3",
+            "src": "/api/asset/18-gqwm4j"
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+    "ok": true,
+    "scene": "s15",
+    "code": "9w8hmfd7",
+    "items": [
+        {
+            "k": "c16",
+            "src": "/api/asset/16-hmaagz"
+        },
+        {
+            "k": "r12",
+            "src": "/api/asset/12-vd2pha"
+        },
+        {
+            "k": "c7",
+            "src": "/api/asset/18-9uaavu"
+        }
+    ],
+    "data": {
+        "t": 0
+    }
+}

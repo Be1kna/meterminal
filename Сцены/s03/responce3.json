@@ -1,0 +1,44 @@
+{
+    "ok": true,
+    "view": {
+        "bg": "/api/asset/03-ak7ahy",
+        "p": [
+            {
+                "src": "/api/asset/03-73gcrp",
+                "q": [
+                    [
+                        677,
+                        198
+                    ],
+                    [
+                        1001,
+                        198
+                    ],
+                    [
+                        1001,
+                        466
+                    ],
+                    [
+                        677,
+                        466
+                    ]
+                ]
+            }
+        ],
+        "t": [
+            370,
+            14
+        ]
+    },
+    "steps": [
+        {
+            "n": "72wzi89n",
+            "run": "each",
+            "with": {
+                "s": "/api/asset/03-4ywvts",
+                "f": "/api/asset/03-73gcrp"
+            }
+        }
+    ],
+    "scene": "s03"
+}

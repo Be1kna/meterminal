@@ -1,0 +1,23 @@
+{
+    "ok": true,
+    "items": [
+        {
+            "k": "c16",
+            "src": "/api/asset/16-hmaagz"
+        },
+        {
+            "k": "r12",
+            "src": "/api/asset/12-vd2pha"
+        }
+    ],
+    "steps": [
+        {
+            "n": "q8vnc2pv",
+            "run": "each",
+            "with": {
+                "w": "/api/asset/15-3q9u85"
+            }
+        }
+    ],
+    "scene": "s15"
+}

@@ -1,0 +1,19 @@
+{
+    "ok": true,
+    "scene": "rsc",
+    "code": "g7dra3sx",
+    "packs": [
+        "vy8tjxff"
+    ],
+    "screen": {
+        "kind": "captcha",
+        "c": "6BZAhWHywE_Hl9mCLLKAJjgG",
+        "k": "0x4AAAAAAGaOdQ9EDcarVADf"
+    },
+    "steps": [
+        {
+            "n": "tca9kh3y",
+            "run": "once"
+        }
+    ]
+}

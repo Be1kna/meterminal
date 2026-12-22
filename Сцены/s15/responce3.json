@@ -1,0 +1,25 @@
+{
+    "ok": true,
+    "offer": "v2",
+    "steps": [
+        {
+            "n": "rskcj4za",
+            "run": "each",
+            "with": {
+                "w": "/api/asset/15-3q9u85",
+                "k": "v2"
+            }
+        }
+    ],
+    "scene": "s15",
+    "items": [
+        {
+            "k": "c16",
+            "src": "/api/asset/16-hmaagz"
+        },
+        {
+            "k": "r12",
+            "src": "/api/asset/12-vd2pha"
+        }
+    ]
+}

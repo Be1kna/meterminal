@@ -1,0 +1,19 @@
+{
+    "ok": true,
+    "scene": "s12",
+    "code": "dz73ne59",
+    "packs": [
+        "2k2zywnu"
+    ],
+    "data": {
+        "ui": {
+            "prompt": "↑ РЫЧАГ = ПРЫЖОК",
+            "end": "GAME OVER",
+            "retry": "↑ РЫЧАГ — ЕЩЁ РАЗ",
+            "title": "МИНИ-ИГРА"
+        }
+    },
+    "with": [
+        "s13"
+    ]
+}

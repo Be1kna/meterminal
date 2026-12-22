@@ -1,0 +1,20 @@
+{
+    "ok": true,
+    "scene": "s11",
+    "packs": [
+        "b6b4pzpd"
+    ],
+    "presets": [
+        {
+            "preset": "video"
+        }
+    ],
+    "data": {
+        "ui": {
+            "ready": "ВИДЕО ГОТОВО",
+            "open": "СМОТРЕТЬ НА YOUTUBE"
+        },
+        "id": "_pYu9R8k1_I",
+        "url": "https://www.youtube.com/shorts/_pYu9R8k1_I"
+    }
+}

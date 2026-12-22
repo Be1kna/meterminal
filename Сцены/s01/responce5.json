@@ -1,0 +1,21 @@
+{
+    "ok": true,
+    "scene": "s01",
+    "code": "rqys27xu",
+    "view": {
+        "p": "/api/asset/01-fry5sq",
+        "q": [
+            -19,
+            -104,
+            420,
+            370
+        ],
+        "n": 0.24
+    },
+    "steps": [
+        {
+            "n": "rr39g6r5",
+            "run": "once"
+        }
+    ]
+}

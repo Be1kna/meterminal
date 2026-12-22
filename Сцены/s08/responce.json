@@ -1,0 +1,44 @@
+{
+    "ok": true,
+    "scene": "s08",
+    "packs": [
+        "idu27njh",
+        "x5jinbbi",
+        "vy8tjxff"
+    ],
+    "presets": [
+        {
+            "preset": "ending",
+            "opts": {
+                "picture": "/api/asset/08-dhd2wn"
+            }
+        }
+    ],
+    "items": [
+        {
+            "k": "c16",
+            "src": "/api/asset/16-hmaagz"
+        },
+        {
+            "k": "r12",
+            "src": "/api/asset/12-vd2pha"
+        },
+        {
+            "k": "v2",
+            "src": "/api/asset/15-3684pa"
+        },
+        {
+            "k": "c7",
+            "src": "/api/asset/18-9uaavu"
+        }
+    ],
+    "steps": [
+        {
+            "n": "9ygc3ir7",
+            "run": "each"
+        }
+    ],
+    "run": {
+        "on": true
+    }
+}

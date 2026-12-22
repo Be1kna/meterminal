@@ -1,0 +1,23 @@
+{
+    "ok": true,
+    "scene": "s09",
+    "packs": [
+        "idu27njh"
+    ],
+    "presets": [
+        {
+            "preset": "ending",
+            "opts": {
+                "style": "crash"
+            }
+        }
+    ],
+    "data": {
+        "ui": {
+            "label": "ERR_MORAL_MODULE_FAILURE",
+            "title": "Не удаётся открыть страницу",
+            "message": "Работа М.И. была неожиданно прервана.",
+            "retry": "Перезагрузить"
+        }
+    }
+}

@@ -1,0 +1,1 @@
+if(!document.getElementById("w35"))throw location.reload(),0;(()=>{var t=window.MI;t.define((async e=>{const o="string"==typeof e.k?e.k:"";for(let e=0;e<8&&o&&!await t.item.claim(o).catch((()=>!1));e++)await new Promise((t=>setTimeout(t,500)));const a=document.getElementById("m471");a?a.dataset.end="a":location.reload()}))})();

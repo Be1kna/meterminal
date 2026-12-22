@@ -1,0 +1,18 @@
+{
+    "ok": true,
+    "scene": "s07",
+    "packs": [
+        "pi5gf7sr"
+    ],
+    "presets": [
+        {
+            "preset": "say"
+        }
+    ],
+    "data": {
+        "message": "Приветствую вас, пользователь"
+    },
+    "with": [
+        "s13"
+    ]
+}

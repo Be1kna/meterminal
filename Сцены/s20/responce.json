@@ -1,0 +1,20 @@
+{
+    "ok": true,
+    "scene": "s20",
+    "packs": [
+        "vy8tjxff"
+    ],
+    "presets": [
+        {
+            "preset": "sound",
+            "opts": {
+                "file": "/api/asset/20-23gu4v",
+                "loop": true,
+                "with": "s06"
+            }
+        }
+    ],
+    "with": [
+        "s06"
+    ]
+}

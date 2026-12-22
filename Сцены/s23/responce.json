@@ -1,0 +1,18 @@
+{
+    "ok": true,
+    "items": [
+        {
+            "k": "c16",
+            "src": "/api/asset/16-hmaagz"
+        },
+        {
+            "k": "r12",
+            "src": "/api/asset/12-vd2pha"
+        },
+        {
+            "k": "v2",
+            "src": "/api/asset/15-3684pa"
+        }
+    ],
+    "light": "green"
+}
