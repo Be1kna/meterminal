@@ -1,0 +1,27 @@
+{
+    "ok": true,
+    "pool": {
+        "m": 1000000,
+        "n": 1000000
+    },
+    "steps": [
+        {
+            "n": "mj8r74ps",
+            "run": "once",
+            "with": {
+                "t": "/api/asset/21-y3t4jr",
+                "m": "/api/asset/21-u9kuw3"
+            }
+        }
+    ],
+    "views": {
+        "s21": {
+            "p": "/api/asset/21-wb4aq9",
+            "g": [
+                0.349,
+                0.925
+            ],
+            "a": 1
+        }
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "ok": true,
+    "items": [
+        {
+            "k": "c16",
+            "src": "/api/asset/16-hmaagz"
+        },
+        {
+            "k": "t9",
+            "src": "/api/asset/08-gxh38u"
+        },
+        {
+            "k": "v2",
+            "src": "/api/asset/15-3684pa"
+        },
+        {
+            "k": "c7",
+            "src": "/api/asset/18-9uaavu"
+        }
+    ],
+    "steps": [
+        {
+            "n": "erkjwvh4",
+            "run": "once",
+            "with": {
+                "h": "/api/asset/21-zg6vx7",
+                "i": "/api/asset/21-u4etz6",
+                "j": "/api/asset/21-vkaict"
+            }
+        }
+    ],
+    "scene": "s21",
+    "gone": [
+        "u15",
+        "e2p",
+        "e21",
+        "x2j"
+    ]
+}
